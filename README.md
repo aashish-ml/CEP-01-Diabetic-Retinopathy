@@ -1,2 +1,28 @@
-# CEP-01-Diabetic-Retinopathy
-CNN model for Diabetic Retinopathy Detection using TensorFlow and Keras.
+# Diabetic Retinopathy Detection using CNN
+
+## Project Overview
+This project implements a Convolutional Neural Network (CNN) for detecting Diabetic Retinopathy from retinal fundus images using TensorFlow and Keras.
+
+## Technologies Used
+- Python
+- TensorFlow
+- Keras
+- NumPy
+- OpenCV
+- Matplotlib
+- Scikit-learn
+
+## Project Workflow
+- Data Loading
+- Image Preprocessing
+- CNN Model Building
+- Model Training
+- Model Evaluation
+- Prediction
+- Model Saving (.keras)
+
+## Result
+The model was successfully trained and evaluated for diabetic retinopathy image classification.
+
+## Author
+**Aashish**
