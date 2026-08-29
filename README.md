@@ -1,4 +1,4 @@
-# Diabetic Retinopathy Detection using CNN
+## Diabetic Retinopathy Detection using CNN
 
 ## Project Overview
 This project implements a Convolutional Neural Network (CNN) for detecting Diabetic Retinopathy from retinal fundus images using TensorFlow and Keras.
